@@ -1,4 +1,7 @@
 # CVB
+
+> **⚠️ Archived.** This repository is no longer maintained. All CVB activity, including code, mapping updates, releases and issues, now takes place at **[github.com/OHDSI/CustomVocabularyBuilder](https://github.com/OHDSI/CustomVocabularyBuilder)**. Please open new issues and pull requests there. The full commit history of this repository has been preserved in that repository under `legacy/`.
+
 CVB, or Custom Vocabulary Builder, is designed to interface with SSSOM-based mappings hosted in GoogleSheets together with self-hosted runners in the Tufts Azure environment to create custom representations of semantic concepts with ID assignments in [OMOP Common Data Model (CDM)](https://www.ohdsi.org/data-standardization/).
 
 ## Reserved Ranges
